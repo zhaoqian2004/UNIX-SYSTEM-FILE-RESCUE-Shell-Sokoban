@@ -115,14 +115,41 @@ After completing the final stage, the game displays the final score and rating.
 
 The rating is determined by the player's cumulative score across all stages.
 
-## 5. Development Environment
+## 6. Screenshots
+
+### Main Menu
+The main menu displayed when the game starts.
+<img width="1239" height="919" alt="image" src="https://github.com/user-attachments/assets/7a1c495d-d8f6-453c-8683-2396a029506f" />
+
+### UNIX Terminal Mission
+After completing the puzzle requirement, the terminal mission becomes available. Use virtual UNIX commands to perform system recovery tasks.
+<img width="1184" height="925" alt="image" src="https://github.com/user-attachments/assets/688e0599-ade9-4cb7-9ee5-37674fb8fce3" />
+
+### Level Completed
+The level completion screen appears after both the puzzle and terminal mission have been completed.
+<img width="1181" height="760" alt="image" src="https://github.com/user-attachments/assets/3d6c64cf-a353-47eb-8745-0513faa7e423" />
+
+## 7. Gameplay Demo
+
+Watch the gameplay demo using the link below.
+
+- **Demo Video:** (https://youtu.be/P0D65bD6U6A)
+
+The video demonstrates the following features:
+
+- Sokoban puzzle gameplay
+- Opening the UNIX terminal and entering commands
+- Unlocking the terminal mission after completing the puzzle requirement
+- Completing the system recovery task and progressing to the next stage
+
+## 8. Development Environment
 
 - Language: C++17
 - IDE: Visual Studio 2022
 - Graphics Library: Raylib
 - Platform: Windows
 
-## 6. Project Structure
+## 9. Project Structure
 
 ```text
 Unixsystem/
@@ -141,7 +168,7 @@ Unixsystem/
 └── Load & Lock.cpp
 ```
 
-## 7. How to Run
+## 10. How to Run
 
 1. Download or clone this repository.
 2. Open the Visual Studio solution or project file.
@@ -150,13 +177,13 @@ Unixsystem/
 
 The project uses Raylib for graphical rendering.
 
-## 8. Controls
+## 11. Controls
 
 The game uses keyboard controls for player movement, puzzle interaction, and terminal input.
 
 Please refer to the in-game instructions for the exact key bindings.
 
-## 9. What I Added
+## 12. What I Added
 
 Compared with the reference project, this project introduces:
 
@@ -168,11 +195,11 @@ Compared with the reference project, this project introduces:
 - Puzzle completion requirements for terminal missions.
 - Recovery progress messages.
 
-## 10. References
+## 13. References
 
 - Load-n-Lock: https://github.com/h8man/Load-n-Lock
 
-## 11. License
+## 14. License
 
 This project is based on the Load-n-Lock reference project.
 
