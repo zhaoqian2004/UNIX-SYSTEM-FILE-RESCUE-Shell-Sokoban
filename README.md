@@ -140,20 +140,11 @@ Compared with the reference project, this project introduces:
 - Puzzle completion requirements for terminal missions.
 - Recovery progress messages.
 
-## 9. Future Improvements
-
-Possible future improvements include:
-
-- Adding more UNIX commands.
-- Expanding the number of recovery missions.
-- Improving the user interface.
-- Adding more puzzle stages and difficulty levels.
-
-## 10. References
+## 9. References
 
 - Load-n-Lock: https://github.com/h8man/Load-n-Lock
 
-## 11. License
+## 10. License
 
 This project is based on the Load-n-Lock reference project.
 
