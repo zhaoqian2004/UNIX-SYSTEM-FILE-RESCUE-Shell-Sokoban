@@ -87,7 +87,7 @@ The game displays:
 - `DEVICE CONNECTED!` when the puzzle objective is completed.
 - `SYSTEM REPAIRED!` when the terminal recovery mission is completed.
 
-### Score & Rating System
+## 4. Score & Rating System
 
 The game includes a score and rating system that evaluates the player's overall progress.
 
@@ -115,14 +115,14 @@ After completing the final stage, the game displays the final score and rating.
 
 The rating is determined by the player's cumulative score across all stages.
 
-## 4. Development Environment
+## 5. Development Environment
 
 - Language: C++17
 - IDE: Visual Studio 2022
 - Graphics Library: Raylib
 - Platform: Windows
 
-## 5. Project Structure
+## 6. Project Structure
 
 ```text
 Unixsystem/
@@ -141,7 +141,7 @@ Unixsystem/
 └── Load & Lock.cpp
 ```
 
-## 6. How to Run
+## 7. How to Run
 
 1. Download or clone this repository.
 2. Open the Visual Studio solution or project file.
@@ -150,13 +150,13 @@ Unixsystem/
 
 The project uses Raylib for graphical rendering.
 
-## 7. Controls
+## 8. Controls
 
 The game uses keyboard controls for player movement, puzzle interaction, and terminal input.
 
 Please refer to the in-game instructions for the exact key bindings.
 
-## 8. What I Added
+## 9. What I Added
 
 Compared with the reference project, this project introduces:
 
@@ -168,11 +168,11 @@ Compared with the reference project, this project introduces:
 - Puzzle completion requirements for terminal missions.
 - Recovery progress messages.
 
-## 9. References
+## 10. References
 
 - Load-n-Lock: https://github.com/h8man/Load-n-Lock
 
-## 10. License
+## 11. License
 
 This project is based on the Load-n-Lock reference project.
 
