@@ -97,17 +97,17 @@
 
 이를 통해 퍼즐 진행과 시스템 복구가 하나의 게임 흐름으로 연결되도록 하였다.
 
-### 4.6🎮 Controls & Gameplay
+### 4.6🎮 조작법 및 게임 플레이 (Controls & Gameplay)
 
-| Key | Action |
+| 키 (Key) | 동작 (Action) |
 | :--- | :--- |
-| `W A S D` / `Arrow Keys` | Move player & push crates (Sokoban mode) |
-| `T` | Open UNIX Terminal (available after connecting all crates) |
-| `Enter` / `Backspace` | Execute or edit commands inside Terminal |
-| `Esc` | Close Terminal (when open) / Quit game (when closed) |
-| `N` / `P` | Next / Previous level |
-| `R` | Reset current level |
-| `G` | Toggle sprite graphics / fallback vector graphics |
+| `W` `A` `S` `D` / 방향키 | 플레이어 이동 및 상자 밀기 (Sokoban 모드) |
+| `T` | UNIX 터미널 열기 (모든 상자 연결 완료 후 사용 가능) |
+| `Enter` / `Backspace` | 터미널 내 명령어 실행 및 수정 |
+| `Esc` | 터미널 닫기 (열려 있을 때) / 게임 종료 (닫혀 있을 때) |
+| `N` / `P` | 다음 스테이지 / 이전 스테이지 이동 |
+| `R` | 현재 스테이지 초기화 (재시작) |
+| `G` | 스프라이트 그래픽 / 기본 벡터 그래픽 전환 |
 
 ## 5. 기존 프로젝트 대비 개선 사항
 
