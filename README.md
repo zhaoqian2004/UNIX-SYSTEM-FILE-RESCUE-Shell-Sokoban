@@ -87,6 +87,34 @@ The game displays:
 - `DEVICE CONNECTED!` when the puzzle objective is completed.
 - `SYSTEM REPAIRED!` when the terminal recovery mission is completed.
 
+### Score & Rating System
+
+The game includes a score and rating system that evaluates the player's overall progress.
+
+### In-Game Score Display
+
+The HUD displays the following information:
+
+- Moves: Number of player movements in the current stage.
+- Level Score: Score earned in the current stage.
+- Total Score: Cumulative score across the game.
+
+### Stage Completion Score
+
+When a stage is completed, the game displays the stage score and total score.
+
+### Final Rating
+
+After completing the final stage, the game displays the final score and rating.
+
+| Total Score | Rating |
+|---|---|
+| 8,000 or more | S |
+| 5,000 or more | A |
+| Below 5,000 | B |
+
+The rating is determined by the player's cumulative score across all stages.
+
 ## 4. Development Environment
 
 - Language: C++17
