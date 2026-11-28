@@ -157,6 +157,5 @@
 ## 9. 참고 자료
 
 - Load-n-Lock GitHub: https://github.com/h8man/Load-n-Lock.git
-- Raylib 공식 홈페이지: https://www.raylib.com/
 - 본 프로젝트 GitHub: [본인 GitHub 저장소 링크 입력]
 
