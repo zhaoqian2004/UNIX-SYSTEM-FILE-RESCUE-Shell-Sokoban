@@ -6,7 +6,7 @@
 - 프로젝트명: UNIX SYSTEM: FILE RESCUE
 - 개발 환경: C++17, Visual Studio 2022, Raylib
 - 참고 프로젝트: Load-n-Lock
-- GitHub 주소: [본인 GitHub 저장소 링크 입력]
+- GitHub 주소: https://github.com/zhaoqian2004/UNIX-SYSTEM-FILE-RESCUE-Shell-Sokoban.git
 - 개발자: 자오 첸[학번:20241125]
 
 ---
@@ -136,13 +136,16 @@
 
 시연 영상에서는 다음 내용을 확인할 수 있다.
 
-1. 게임 실행 및 시작 화면
-2. Sokoban 퍼즐 플레이
-3. 퍼즐 해결 후 터미널 미션 진행
-4. UNIX 명령어 실행 및 결과 확인
-5. 스테이지 완료 및 다음 스테이지 진행
+1. 게임 실행 및 시작 화면/Sokoban 퍼즐 플레이
+   <img width="679" height="675" alt="image" src="https://github.com/user-attachments/assets/0441375a-cf4a-470a-ae0f-93847d0d1616" />
+   
+2. 퍼즐 해결 후 터미널 미션 진행
+   <img width="943" height="596" alt="image" src="https://github.com/user-attachments/assets/300558f8-a8fd-4760-9276-f0959904c4e1" />
 
-실행 화면과 주요 기능은 별도의 시연 영상 및 스크린샷을 통해 첨부하였다.
+3. UNIX 명령어 실행 및 결과 확인
+   <img width="1107" height="867" alt="image" src="https://github.com/user-attachments/assets/db2b4e2a-bef2-4b9e-9e36-c0a897a45c75" />
+   
+5. 스테이지 완료 및 다음 스테이지 진행
 
 ## 8. 결론
 
@@ -157,5 +160,4 @@
 ## 9. 참고 자료
 
 - Load-n-Lock GitHub: https://github.com/h8man/Load-n-Lock.git
-- 본 프로젝트 GitHub: [본인 GitHub 저장소 링크 입력]
-
+- 본 프로젝트 GitHub:https://github.com/zhaoqian2004/UNIX-SYSTEM-FILE-RESCUE-Shell-Sokoban.git
